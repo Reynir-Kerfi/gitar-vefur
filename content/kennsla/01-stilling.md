@@ -22,7 +22,7 @@ Strengirnir eru stilltir með fimm hálftóna á milli, nema milli G og B þar s
 ## Í hvað nota ég þetta?
 Allt á vefnum byggir á þremur tegundum mynda.
 
-**Gripamynd (chord diagram)** sýnir hálsinn eins og gítarinn standi upp við vegg. Dýpsti strengurinn er lengst til vinstri. Tölurnar eru fingur: 1 vísifingur, 2 langatöng, 3 baugfingur og 4 litlifingur. X þýðir að strengurinn er ekki spilaður, hringur að hann hljómi opinn. Rauði punkturinn er **grunntónninn (root)**, nótan sem gripið heitir eftir.
+**Gripamynd (chord diagram)** sýnir hálsinn eins og gítarinn standi upp við vegg. Dýpsti strengurinn er lengst til vinstri. Tölurnar eru fingur: 1 vísifingur, 2 langatöng, 3 baugfingur og 4 litlifingur. X þýðir að strengurinn er ekki spilaður, hringur að hann hljómi opinn. Appelsínuguli punkturinn er **grunntónninn (root)**, nótan sem gripið heitir eftir.
 
 @grip Em
 

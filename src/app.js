@@ -167,7 +167,7 @@ $$('.guitar').forEach(svg => {
     dots.innerHTML = sh.frets.map((f, i) => {
       const y = geo.y[5 - i]; if (f === null) return `<path d="M${geo.nut - 26} ${y - 7}l14 14m0-14l-14 14" stroke="#fff" stroke-width="4"/>`;
       if (!f) return ''; const n = ns.find(k => k.pc === m[i] % 12), x = (geo.f[f - 1] + geo.f[f]) / 2;
-      return `<circle cx="${x}" cy="${y}" r="13.5" fill="${n.deg === '1' ? '#f5b92e' : '#fff'}"/><text x="${x}" y="${y + 6}" text-anchor="middle" font-weight="700" font-size="16" fill="#1d0b0e">${n.note}</text>`;
+      return `<circle cx="${x}" cy="${y}" r="13.5" fill="${n.deg === '1' ? '#ff8a3c' : '#fff'}"/><text x="${x}" y="${y + 6}" text-anchor="middle" font-weight="700" font-size="16" fill="#1a0f08">${n.note}</text>`;
     }).join('');
   };
   const hit = i => { const sh = T.shapes(chord)[0], f = sh.frets[5 - i]; if (f === null) return; S.pluck(T.midiAt(i + 1, f)); const el = strings[i]; el.classList.remove('on'); el.getBoundingClientRect(); el.classList.add('on'); };

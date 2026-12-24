@@ -8,7 +8,7 @@ stutt: Do re mí fa so la tí do. Skalinn sem öll grip og hljómagangar eru mæ
 
 @hals dur C 0 3
 
-Rauðu ferningarnir eru grunntónninn C. Tölurnar kallast **þrep (degrees)** og segja hversu langt nótan er frá grunntóninum. Skiptu á milli nótna og þrepa með hnappinum.
+Appelsínugulu ferningarnir eru grunntónninn C. Tölurnar kallast **þrep (degrees)** og segja hversu langt nótan er frá grunntóninum. Skiptu á milli nótna og þrepa með hnappinum.
 
 ## Af hverju virkar þetta?
 Uppskriftin er alltaf sú sama: **heill, heill, hálfur, heill, heill, heill, hálfur**. Á einum streng eru það 2, 2, 1, 2, 2, 2, 1 bönd.

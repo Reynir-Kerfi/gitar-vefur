@@ -32,10 +32,10 @@ export function chordSvg(name, shape) {
   shape.frets.forEach((f, i) => {
     if (f === null) { s += `<path d="M${x(i) - 5} ${y0 - 21}l10 10m0-10l-10 10" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>`; return; }
     const n = noteFor(midi[i], notes), root = n.deg === '1';
-    if (f === 0) s += `<circle cx="${x(i)}" cy="${y0 - 16}" r="5.5" fill="${root ? 'var(--red)' : 'none'}" stroke="${root ? 'var(--red)' : 'var(--ink)'}" stroke-width="2.2"/>`;
+    if (f === 0) s += `<circle cx="${x(i)}" cy="${y0 - 16}" r="5.5" fill="${root ? 'var(--heim)' : 'none'}" stroke="${root ? 'var(--heim)' : 'var(--ink)'}" stroke-width="2.2"/>`;
     else {
-      if (root || !barred.has(i)) s += `<circle cx="${x(i)}" cy="${y(f)}" r="10.5" fill="${root ? 'var(--red)' : 'var(--pearl)'}"/>`;
-      if (shape.fingers[i]) s += `<text x="${x(i)}" y="${y(f) + 5}" text-anchor="middle" class="fing" fill="${root ? '#fff' : '#1d0b0e'}">${shape.fingers[i]}</text>`;
+      if (root || !barred.has(i)) s += `<circle cx="${x(i)}" cy="${y(f)}" r="10.5" fill="${root ? 'var(--heim)' : 'var(--pearl)'}"/>`;
+      if (shape.fingers[i]) s += `<text x="${x(i)}" y="${y(f) + 5}" text-anchor="middle" class="fing" fill="#1a0f08">${shape.fingers[i]}</text>`;
     }
     s += `<text x="${x(i)}" y="${H - 14}" text-anchor="middle" class="lbl${root ? ' root' : ''}">${n.note}</text>`;
   });

@@ -34,7 +34,7 @@ Af hverju passar mollskali yfir dúrkennd grip eins og A7? Í A7 er nótan C#, e
 @tab penta-a
 
 2. Notaðu síðan aðeins þrjár nótur og búðu til stutta setningu. Endurtaktu hana. Góð sóló eru setningar en ekki skalaæfingar.
-3. Kveiktu á [12 takta blús í A](/kennsla/tolf-takta-blus/) og spilaðu yfir. **Endaðu setningar á rauðu nótunum.**
+3. Kveiktu á [12 takta blús í A](/kennsla/tolf-takta-blus/) og spilaðu yfir. **Endaðu setningar á appelsínugulu nótunum.**
 
 @myndband pentatonik
 
