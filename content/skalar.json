@@ -1,0 +1,14 @@
+{
+  "moll-penta": { "blaer": "Hrár og öruggur", "notkun": "Fyrsti sólóskalinn. Passar yfir blús og rokk í sömu tóntegund og yfir mollgrip.", "log": "Sólóin í flestum blús- og rokklögum.", "hljomar": ["m", "m7", "7"], "kafli": "pentatonik" },
+  "blus": { "blaer": "Spenntur", "notkun": "Moll-pentatónískur með bláu nótunni, b5. Notaðu hana sem hlaupanótu.", "log": "Sunshine of Your Love (í D).", "hljomar": ["7", "m", "m7"], "kafli": "pentatonik" },
+  "dur-penta": { "blaer": "Bjartur og sætur", "notkun": "Laglínur og sóló yfir dúrgrip. Öruggur í kántrí, poppi og yfir I í blús.", "log": "Amazing Grace, öll laglínan.", "hljomar": ["", "6", "7"], "kafli": "pentatonik" },
+  "dur": { "blaer": "Bjartur", "notkun": "Grunnur allrar hljómfræði. Passar yfir hljómaganga í dúr.", "log": "Heims um ból, öll laglínan.", "hljomar": ["", "maj7", "add9"], "kafli": "durskalinn" },
+  "moll": { "blaer": "Dapur", "notkun": "Laglínur og sóló í moll þegar fimmta gripið er líka moll.", "log": "Krummavísur eru með gripum úr þessum skala.", "hljomar": ["m", "m7"], "kafli": "moll" },
+  "hljomhaefur-moll": { "blaer": "Dramatískur", "notkun": "Yfir V7 í moll, til dæmis yfir E7 í lagi í Am.", "log": "Gripin í Á Sprengisandi og Sofðu unga ástin mín.", "hljomar": ["m"], "kafli": "moll" },
+  "laghaefur-moll": { "blaer": "Fágaður", "notkun": "Laglínur í moll á uppleið, og mikið notaður í djassi.", "log": "Laglínan í Yesterday.", "hljomar": ["m"], "kafli": "moll" },
+  "dorisk": { "blaer": "Bjartari moll", "notkun": "Yfir moll-sjöundargrip þegar dúrgrip er á fjórða þrepi.", "log": "Oye Como Va, Scarborough Fair.", "hljomar": ["m", "m7"], "kafli": "kirkjutontegundir" },
+  "mixolydisk": { "blaer": "Blúsaður dúr", "notkun": "Yfir sjöundargrip í blús, rokki og fönki.", "log": "Norwegian Wood.", "hljomar": ["7", "9", ""], "kafli": "kirkjutontegundir" },
+  "lydisk": { "blaer": "Draumkenndur", "notkun": "Yfir dúrgrip og maj7 þegar þú vilt svífandi hljóm.", "log": "Upphafið á stefi The Simpsons, Ísland, farsælda frón.", "hljomar": ["", "maj7"], "kafli": "kirkjutontegundir" },
+  "frygisk": { "blaer": "Spænskur og dimmur", "notkun": "Flamenco og þungarokk, yfir mollgrip.", "log": "Algengur í flamenco-tónlist.", "hljomar": ["m", "m7"], "kafli": "kirkjutontegundir" },
+  "lokrisk": { "blaer": "Óstöðugur", "notkun": "Sjaldgæfur. Passar yfir hálfminnkað grip.", "log": "Heyrist helst í djassi og þungarokki.", "hljomar": ["m7b5", "dim"], "kafli": "kirkjutontegundir" }
+}

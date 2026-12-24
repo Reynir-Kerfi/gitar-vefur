@@ -1,0 +1,214 @@
+{
+  "id": "amazing-grace",
+  "titill": "Amazing Grace",
+  "flokkur": [
+    "erlent"
+  ],
+  "hofundar": "Texti: John Newton, 1779. Lag: New Britain, 1829.",
+  "lykill": "G",
+  "takttegund": "3/4",
+  "hradi": 84,
+  "capo": "Ekki nauðsynlegt",
+  "stig": 1,
+  "stutt": "Vals með fjórum opnum gripum og laglínu úr fimm nótum.",
+  "grip": [
+    "G",
+    "C",
+    "D",
+    "Em"
+  ],
+  "slag": "D-D-DU",
+  "afhverju": "I, IV og V í G-dúr, með **vi**, Em, í lokin til að gefa síðustu línunni dýpt. Laglínan notar bara fimm nótur, G, A, B, D og E. Það er **G dúr-pentatóníski skalinn**. Lagið er því besta fyrsta sólóæfingin: sömu fimm nóturnar passa yfir öll gripin.",
+  "taktar": {
+    "takt": [
+      "G",
+      "G",
+      "C",
+      "G",
+      "G",
+      "G",
+      "D",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "G",
+      "G"
+    ],
+    "rom": [
+      "I",
+      "I",
+      "IV",
+      "I",
+      "I",
+      "I",
+      "V",
+      "V",
+      "I",
+      "I",
+      "IV",
+      "I",
+      "vi",
+      "V",
+      "I",
+      "I"
+    ],
+    "skyring": [
+      "Heima. Lagið byrjar á slagi 3 í taktinum á undan.",
+      "Heima.",
+      "IV lyftir línunni.",
+      "Heim.",
+      "Heima.",
+      "Heima.",
+      "V. Línan endar á spurningu.",
+      "V áfram, lengsta biðin í laginu.",
+      "Svarið byrjar heima.",
+      "Heima.",
+      "IV aftur.",
+      "Heim.",
+      "vi, mollfrændinn, gefur dýpt.",
+      "V togar heim.",
+      "Komin heim.",
+      "Heima. Upptakturinn að næsta erindi er á slagi 3."
+    ]
+  },
+  "tab": {
+    "tegund": "Laglína",
+    "hradi": 84,
+    "taktar": [
+      {
+        "c": "",
+        "t": "4.0:2",
+        "l": "A-",
+        "upp": true
+      },
+      {
+        "c": "G",
+        "t": "3.0:4 2.0:1 3.0:1",
+        "l": "mazing"
+      },
+      {
+        "c": "G",
+        "t": "2.0:4 3.2:2",
+        "l": "grace, how"
+      },
+      {
+        "c": "C",
+        "t": "3.0:4 4.2:2",
+        "l": "sweet the"
+      },
+      {
+        "c": "G",
+        "t": "4.0:4 4.0:2",
+        "l": "sound that"
+      },
+      {
+        "c": "G",
+        "t": "3.0:4 2.0:1 3.0:1",
+        "l": "saved a"
+      },
+      {
+        "c": "G",
+        "t": "2.0:4 3.2:2",
+        "l": "wretch like"
+      },
+      {
+        "c": "D",
+        "t": "2.3:6",
+        "l": "me."
+      },
+      {
+        "c": "D",
+        "t": "r:4 2.0:2",
+        "l": "I"
+      },
+      {
+        "c": "G",
+        "t": "2.3:4 2.0:1 3.0:1",
+        "l": "once was"
+      },
+      {
+        "c": "G",
+        "t": "2.0:4 3.2:2",
+        "l": "lost, but"
+      },
+      {
+        "c": "C",
+        "t": "3.0:4 4.2:2",
+        "l": "now am"
+      },
+      {
+        "c": "G",
+        "t": "4.0:4 4.0:2",
+        "l": "found, was"
+      },
+      {
+        "c": "Em",
+        "t": "3.0:4 2.0:1 3.0:1",
+        "l": "blind, but"
+      },
+      {
+        "c": "D",
+        "t": "2.0:4 3.2:2",
+        "l": "now I"
+      },
+      {
+        "c": "G",
+        "t": "3.0:6",
+        "l": "see."
+      },
+      {
+        "c": "G",
+        "t": "3.0:4",
+        "l": ""
+      }
+    ]
+  },
+  "texti": [
+    {
+      "k": "1. erindi",
+      "l": [
+        "A[G]mazing grace, how [C]sweet the [G]sound",
+        "that saved a wretch like [D]me.",
+        "I [G]once was lost, but [C]now am [G]found,",
+        "was [Em]blind, but [D]now I [G]see."
+      ]
+    },
+    {
+      "k": "2. erindi",
+      "l": [
+        "’Twas [G]grace that taught my [C]heart to [G]fear,",
+        "and grace my fears re[D]lieved.",
+        "How [G]precious did that [C]grace ap[G]pear",
+        "the [Em]hour I [D]first be[G]lieved."
+      ]
+    },
+    {
+      "k": "3. erindi",
+      "l": [
+        "Through [G]many dangers, [C]toils and [G]snares",
+        "I have already [D]come;",
+        "’tis [G]grace hath brought me [C]safe thus [G]far,",
+        "and [Em]grace will [D]lead me [G]home."
+      ]
+    }
+  ],
+  "kennsla": [
+    "taktur-og-aslattur",
+    "hljomagangar",
+    "pentatonik"
+  ],
+  "skali": [
+    "dur-penta",
+    "G",
+    0,
+    3
+  ],
+  "myndbond": [
+    "amazing-grace"
+  ],
+  "rettur": "Lag og texti eru úr höfundarétti."
+}

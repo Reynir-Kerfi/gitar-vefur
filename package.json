@@ -1,0 +1,11 @@
+{
+  "name": "gitar-vefur",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test.js",
+    "build": "node build.js",
+    "preview": "node build.js --forskodun"
+  },
+  "engines": { "node": ">=20" }
+}

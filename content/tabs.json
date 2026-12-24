@@ -1,0 +1,11 @@
+{
+  "daemi-tab": { "takttegund": "4/4", "hradi": 80, "texti": "Allt á 1. og 2. streng", "taktar": [{ "t": "1.0:2 1.1:2 1.3:2 1.1:2" }, { "t": "1.0:2 2.3:2 2.1:4" }] },
+  "attund": { "takttegund": "4/4", "hradi": 80, "texti": "Áttundir: G á 6. og 4. streng, svo C á 5. og 3. streng", "taktar": [{ "t": "6.3:4 4.5:4" }, { "t": "5.3:4 3.5:4" }] },
+  "dur-einn-strengur": { "takttegund": "4/4", "hradi": 100, "texti": "C-dúr á 2. streng", "taktar": [{ "t": "2.1:2 2.3:2 2.5:2 2.6:2" }, { "t": "2.8:2 2.10:2 2.12:2 2.13:2" }] },
+  "dur-c": { "takttegund": "4/4", "hradi": 100, "texti": "C-dúr í opinni stöðu", "taktar": [{ "t": "5.3:1 4.0:1 4.2:1 4.3:1 3.0:1 3.2:1 2.0:1 2.1:1" }, { "t": "2.1:1 2.0:1 3.2:1 3.0:1 4.3:1 4.2:1 4.0:1 5.3:1" }] },
+  "penta-a": { "takttegund": "4/4", "hradi": 90, "texti": "A moll-pentatónískur, fyrsta staða", "taktar": [{ "t": "6.5:1 6.8:1 5.5:1 5.7:1 4.5:1 4.7:1 3.5:1 3.7:1" }, { "t": "2.5:1 2.8:1 1.5:1 1.8:1 1.5:1 2.8:1 2.5:1 3.7:1" }, { "t": "3.5:1 4.7:1 4.5:1 5.7:1 5.5:1 6.8:1 6.5:2" }] },
+  "moll-a": { "takttegund": "4/4", "hradi": 100, "texti": "Náttúrulegur A-moll í opinni stöðu", "taktar": [{ "t": "5.0:1 5.2:1 5.3:1 4.0:1 4.2:1 4.3:1 3.0:1 3.2:1" }, { "t": "3.2:1 3.0:1 4.3:1 4.2:1 4.0:1 5.3:1 5.2:1 5.0:1" }] },
+  "skokk-a": { "takttegund": "4/4", "hradi": 96, "skokk": true, "texti": "Skokk í A, einn taktur af hverju gripi", "skokkgrip": ["A7", "D7", "E7"] },
+  "skokk-e": { "takttegund": "4/4", "hradi": 92, "skokk": true, "texti": "Skokk í E. B7 er slegið sem heilt grip.", "taktar": [{ "c": "E7", "t": "6.0+5.2:1 6.0+5.2:1 6.0+5.4:1 6.0+5.4:1 6.0+5.2:1 6.0+5.2:1 6.0+5.4:1 6.0+5.4:1" }, { "c": "A7", "t": "5.0+4.2:1 5.0+4.2:1 5.0+4.4:1 5.0+4.4:1 5.0+4.2:1 5.0+4.2:1 5.0+4.4:1 5.0+4.4:1" }, { "c": "B7", "t": "5.2+4.1+3.2+2.0:2 5.2+4.1+3.2+2.0:2 5.2+4.1+3.2+2.0:2 5.2+4.1+3.2+2.0:2" }] },
+  "setning-a": { "takttegund": "4/4", "hradi": 84, "skokk": true, "texti": "Blússetning sem endar á grunntóni", "taktar": [{ "c": "A7", "t": "1.8:1 1.5:1 2.8:1 2.5:1 3.7:1 3.5:1 4.7:2" }] }
+}

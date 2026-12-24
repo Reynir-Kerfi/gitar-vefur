@@ -1,0 +1,131 @@
+{
+  "id": "frankie-and-johnny",
+  "titill": "Frankie and Johnny",
+  "flokkur": [
+    "blus"
+  ],
+  "hofundar": "Bandarískt þjóðlag frá því um 1900.",
+  "lykill": "A",
+  "takttegund": "4/4",
+  "hradi": 104,
+  "skokk": true,
+  "capo": "Ekki nauðsynlegt",
+  "stig": 1,
+  "stutt": "Ástarsaga með slæman endi yfir 12 takta. Fyrsti blúsinn þinn.",
+  "grip": [
+    "A7",
+    "D7",
+    "E7"
+  ],
+  "slag": "DUDUDUDU",
+  "afhverju": "Þetta er 12 takta form í sinni elstu mynd. Munurinn á því og hefðbundnum blús er í takti 10: hér er **V haldið í tvo takta** í stað þess að ganga niður um IV. Síðasti takturinn er líka heima en ekki á V. Berðu það saman við [12 takta blús](/kennsla/tolf-takta-blus/).",
+  "taktar": {
+    "takt": [
+      "A7",
+      "A7",
+      "A7",
+      "A7",
+      "D7",
+      "D7",
+      "A7",
+      "A7",
+      "E7",
+      "E7",
+      "A7",
+      "A7"
+    ],
+    "rom": [
+      "I",
+      "I",
+      "I",
+      "I",
+      "IV",
+      "IV",
+      "I",
+      "I",
+      "V",
+      "V",
+      "I",
+      "I"
+    ],
+    "skyring": [
+      "Heima. Sagan kynnt.",
+      "Heima.",
+      "Heima.",
+      "Heima, sjöundin fer að toga í IV.",
+      "IV. Loforðin eru gefin.",
+      "Áfram á IV.",
+      "Heim aftur.",
+      "Heima.",
+      "V, hápunkturinn: viðlagslínan byrjar.",
+      "V haldið áfram, ekki IV eins og í flestum blús.",
+      "Heim með dóminn.",
+      "Heima. Bættu við E7 hér ef þú vilt viðsnúning."
+    ]
+  },
+  "tab": {
+    "tegund": "Undirleikur",
+    "hradi": 104,
+    "skokkgrip": [
+      "A7",
+      "A7",
+      "A7",
+      "A7",
+      "D7",
+      "D7",
+      "A7",
+      "A7",
+      "E7",
+      "E7",
+      "A7",
+      "A7"
+    ],
+    "aths": "Skokkundirleikur fyrir alla tólf taktana."
+  },
+  "texti": [
+    {
+      "k": "1. erindi",
+      "l": [
+        "[A7]Frankie and Johnny were lovers,",
+        "oh, Lordy, how they could love.",
+        "They [D7]swore to be true to each other,",
+        "true as the stars a[A7]bove.",
+        "He was her [E7]man, but he done her [A7]wrong."
+      ]
+    },
+    {
+      "k": "2. erindi",
+      "l": [
+        "[A7]Frankie went down to the corner,",
+        "just for a bucket of beer.",
+        "She [D7]said, “Mister bartender,",
+        "has my lovin’ Johnny been [A7]here?",
+        "He is my [E7]man, but he’s doin’ me [A7]wrong.”"
+      ]
+    },
+    {
+      "k": "3. erindi",
+      "l": [
+        "[A7]“I don’t want to cause you no trouble,",
+        "I ain’t gonna tell you no lie,",
+        "I [D7]saw your man about an hour ago",
+        "with a girl named Nellie [A7]Bly.",
+        "He is your [E7]man, but he’s doin’ you [A7]wrong.”"
+      ]
+    }
+  ],
+  "kennsla": [
+    "tolf-takta-blus",
+    "pentatonik"
+  ],
+  "skali": [
+    "blus",
+    "A",
+    5,
+    8
+  ],
+  "myndbond": [
+    "frankie"
+  ],
+  "rettur": "Þjóðlag, úr höfundarétti. Til eru margar útgáfur af textanum."
+}

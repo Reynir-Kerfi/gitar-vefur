@@ -1,0 +1,73 @@
+{
+  "id": "stal-og-hnifur",
+  "titill": "Stál og hnífur",
+  "flokkur": [
+    "islenskt"
+  ],
+  "hofundar": "Lag og texti: Bubbi Morthens.",
+  "lykill": "Em",
+  "takttegund": "4/4",
+  "hradi": 100,
+  "capo": "Ekki nauðsynlegt",
+  "stig": 1,
+  "stutt": "Fimm opin grip í Em. Lagið sem allir kunna við varðeldinn.",
+  "grip": [
+    "Em",
+    "Am",
+    "B7",
+    "C",
+    "G"
+  ],
+  "slag": "D-DU-UDU",
+  "afhverju": "Lagið er í E-moll og snýst um **i, iv og V7**: Em, Am og B7. B7 er dúrgrip þótt tóntegundin sé moll, því nótan D# togar fast heim í E. Millikaflinn fer í **C og G**, VI og III. Þau eru dúrgrip úr sömu tóntegund og þar birtir til áður en B7 leiðir heim.",
+  "lidir": [
+    {
+      "k": "Erindi",
+      "r": [
+        [
+          "Em",
+          "Am"
+        ],
+        [
+          "B7",
+          "Em"
+        ],
+        [
+          "Am"
+        ],
+        [
+          "B7",
+          "Em"
+        ]
+      ]
+    },
+    {
+      "k": "Millikafli (tvisvar)",
+      "r": [
+        [
+          "C",
+          "G"
+        ],
+        [
+          "B7",
+          "Em"
+        ]
+      ]
+    }
+  ],
+  "kennsla": [
+    "fyrstu-gripin",
+    "moll",
+    "hljomagangar"
+  ],
+  "skali": [
+    "moll",
+    "E",
+    0,
+    3
+  ],
+  "myndbond": [
+    "stal-og-hnifur"
+  ],
+  "rettur": "Lag og texti njóta höfundaréttar. Hér eru því aðeins grip, hljómagangur og ásláttur. Textinn heyrist á upptökunni."
+}

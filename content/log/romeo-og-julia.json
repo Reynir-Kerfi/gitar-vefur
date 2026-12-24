@@ -1,0 +1,88 @@
+{
+  "id": "romeo-og-julia",
+  "titill": "Rómeó og Júlía",
+  "flokkur": [
+    "islenskt"
+  ],
+  "hofundar": "Lag og texti: Bubbi Morthens.",
+  "lykill": "A",
+  "takttegund": "4/4",
+  "hradi": 84,
+  "capo": "Ekki nauðsynlegt",
+  "stig": 3,
+  "stutt": "Opin grip í A með tveimur þvergripum, F#m og Bm.",
+  "grip": [
+    "A",
+    "D",
+    "E",
+    "F#m",
+    "Bm"
+  ],
+  "slag": "D-DU-UDU",
+  "afhverju": "Lagið er í A-dúr. Það byrjar á **I og IV**, A og D, sem er hlýtt og kyrrt. Þá tekur **vi**, F#m, við og línan gengur niður E og D í stað þess að leysast heim. Seinni hluti erindisins færist í **ii og vi**, Bm og F#m, og dökknar. Viðlagið rís á **V**, E, og þar er spennan mest.",
+  "lidir": [
+    {
+      "k": "Erindi, fyrri hluti (tvisvar)",
+      "r": [
+        [
+          "A",
+          "D",
+          "A"
+        ],
+        [
+          "F#m",
+          "E",
+          "D"
+        ]
+      ]
+    },
+    {
+      "k": "Erindi, seinni hluti (tvisvar)",
+      "r": [
+        [
+          "Bm",
+          "F#m"
+        ],
+        [
+          "D",
+          "A"
+        ]
+      ]
+    },
+    {
+      "k": "Viðlag",
+      "r": [
+        [
+          "E"
+        ],
+        [
+          "D",
+          "A"
+        ],
+        [
+          "E",
+          "D"
+        ],
+        [
+          "A",
+          "E",
+          "D"
+        ]
+      ]
+    }
+  ],
+  "kennsla": [
+    "thvergrip",
+    "hljomagangar"
+  ],
+  "skali": [
+    "dur-penta",
+    "A",
+    2,
+    5
+  ],
+  "myndbond": [
+    "romeo"
+  ],
+  "rettur": "Lag og texti njóta höfundaréttar. Hér eru því aðeins grip, hljómagangur og ásláttur. Textinn heyrist á upptökunni."
+}

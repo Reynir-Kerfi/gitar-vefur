@@ -1,0 +1,113 @@
+{
+  "id": "krummavisur",
+  "titill": "Krummavísur",
+  "undirtitill": "Krummi svaf í klettagjá",
+  "flokkur": [
+    "islenskt"
+  ],
+  "hofundar": "Íslenskt þjóðlag. Ljóð: Jón Thoroddsen (1818–1868).",
+  "lykill": "Am",
+  "takttegund": "4/4",
+  "hradi": 92,
+  "capo": "Ekki nauðsynlegt",
+  "stig": 1,
+  "stutt": "Tvö grip, Am og Em. Besta fyrsta íslenska lagið.",
+  "grip": [
+    "Am",
+    "Em"
+  ],
+  "slag": "D-D-D-DU",
+  "afhverju": "Aðeins **i og v**: Am og Em. Í flestum mollögum er fimmta þrepið dúrgrip, E7, sem togar fast heim. Hér er það moll og togið verður veikt. Það gefur laginu þennan forna og kalda blæ sem hæfir hrafni á vetrarnóttu.",
+  "tab": {
+    "tegund": "Undirleikur",
+    "hradi": 92,
+    "plokk": "b:1 3:1 2:1 3:1 1:1 3:1 2:1 3:1",
+    "plokkgrip": [
+      "Am",
+      "Em",
+      "Am"
+    ],
+    "aths": "Plokkmynstur, eitt á hvert grip. Skiptingin Am, Em, Am kemur í lok hverrar hendingar."
+  },
+  "texti": [
+    {
+      "k": "1. erindi",
+      "l": [
+        "[Am]Krummi svaf í klettagjá,",
+        "kaldri vetrarnóttu á,",
+        "verður margt að meini,",
+        "[Em]verður margt að [Am]meini.",
+        "[Am]Fyrr en dagur fagur rann",
+        "freðið nefið dregur hann",
+        "undan stórum steini,",
+        "[Em]undan stórum [Am]steini."
+      ]
+    },
+    {
+      "k": "2. erindi",
+      "l": [
+        "[Am]Allt er frosið úti gor,",
+        "ekkert fæst við ströndu mor,",
+        "svengd er metti mína,",
+        "[Em]svengd er metti [Am]mína.",
+        "[Am]Ef að húsum heim ég fer,",
+        "heimafrakkur bannar mér",
+        "seppi úr sorpi að tína,",
+        "[Em]seppi úr sorpi að [Am]tína."
+      ]
+    },
+    {
+      "k": "3. erindi",
+      "l": [
+        "[Am]Öll er þakin ísi jörð,",
+        "ekki séð á holtabörð",
+        "fleygir fuglar geta,",
+        "[Em]fleygir fuglar [Am]geta.",
+        "[Am]En þó leiti út um mó,",
+        "auða hvergi lítur tó;",
+        "hvað á hrafn að éta,",
+        "[Em]hvað á hrafn að [Am]éta?"
+      ]
+    },
+    {
+      "k": "4. erindi",
+      "l": [
+        "[Am]Á sér krummi ýfði stél,",
+        "einnig brýndi gogginn vel,",
+        "flaug úr fjallagjótum,",
+        "[Em]flaug úr fjalla[Am]gjótum.",
+        "[Am]Lítur yfir byggð og bú,",
+        "á bæjum fyrr en vakna hjú,",
+        "veifar vængjum skjótum,",
+        "[Em]veifar vængjum [Am]skjótum."
+      ]
+    },
+    {
+      "k": "5. erindi",
+      "l": [
+        "[Am]Sálaður á síðu lá",
+        "sauður feitur garði hjá,",
+        "fyrrum frár á velli,",
+        "[Em]fyrrum frár á [Am]velli.",
+        "[Am]„Krunk, krunk! nafnar, komið hér!",
+        "krunk, krunk! því oss búin er",
+        "krás á köldu svelli,",
+        "[Em]krás á köldu [Am]svelli.“"
+      ]
+    }
+  ],
+  "kennsla": [
+    "fyrstu-gripin",
+    "moll"
+  ],
+  "skali": [
+    "moll",
+    "A",
+    0,
+    3
+  ],
+  "myndbond": [
+    "krummavisur"
+  ],
+  "rettur": "Þjóðlag og ljóð úr höfundarétti."
+}

@@ -1,0 +1,87 @@
+{
+  "id": "sweet-home-chicago",
+  "titill": "Sweet Home Chicago",
+  "flokkur": [
+    "blus"
+  ],
+  "hofundar": "Robert Johnson, hljóðritað 1936.",
+  "lykill": "E",
+  "takttegund": "4/4",
+  "hradi": 108,
+  "skokk": true,
+  "capo": "Ekki nauðsynlegt",
+  "stig": 2,
+  "stutt": "Klassískur blús í E með hröðum skiptum og skokki.",
+  "grip": [
+    "E7",
+    "A7",
+    "B7"
+  ],
+  "slag": "DUDUDUDU",
+  "afhverju": "12 takta blús með **hröðum skiptum**: IV kemur strax í takti 2. E er uppáhaldstóntegund blúsgítarleikara því grunntónar I og IV, E og A, eru lausir strengir. Þú getur látið bassann óma og haft fingurna frjálsa.",
+  "taktar": {
+    "takt": [
+      "E7",
+      "A7",
+      "E7",
+      "E7",
+      "A7",
+      "A7",
+      "E7",
+      "E7",
+      "B7",
+      "A7",
+      "E7",
+      "B7"
+    ],
+    "rom": [
+      "I",
+      "IV",
+      "I",
+      "I",
+      "IV",
+      "IV",
+      "I",
+      "I",
+      "V",
+      "IV",
+      "I",
+      "V"
+    ],
+    "skyring": [
+      "Heima.",
+      "Hröð skipti: IV strax.",
+      "Heim.",
+      "Heima, togið í IV eykst.",
+      "IV.",
+      "IV.",
+      "Heima.",
+      "Heima.",
+      "V, hápunkturinn.",
+      "Niður um IV.",
+      "Heima.",
+      "Viðsnúningur á V."
+    ]
+  },
+  "kennsla": [
+    "tolf-takta-blus",
+    "pentatonik"
+  ],
+  "blus": true,
+  "skali": [
+    "blus",
+    "E",
+    0,
+    3
+  ],
+  "myndbond": [
+    "sweet-home"
+  ],
+  "tenglar": [
+    [
+      "Texti og tabs hjá JustinGuitar",
+      "https://justinguitar.com/songs/robert-johnson-sweet-home-chicago-chords-tabs-guitar-lesson-sg-228"
+    ]
+  ],
+  "rettur": "Réttarstaða verksins er ólík milli landa. Því birtum við aðeins grip, hljómagang og áslátt og vísum á texta og tabs."
+}

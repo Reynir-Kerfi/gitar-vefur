@@ -1,0 +1,75 @@
+{
+  "id": "key-to-the-highway",
+  "titill": "Key to the Highway",
+  "flokkur": [
+    "blus"
+  ],
+  "hofundar": "Charles Segar og Big Bill Broonzy.",
+  "lykill": "A",
+  "takttegund": "4/4",
+  "hradi": 84,
+  "skokk": true,
+  "capo": "Ekki nauðsynlegt",
+  "stig": 2,
+  "stutt": "Átta takta blús. Styttra form þar sem V kemur strax.",
+  "grip": [
+    "A7",
+    "E7",
+    "D7"
+  ],
+  "slag": "DUDUDUDU",
+  "afhverju": "Hér eru taktarnir **átta en ekki tólf**. V kemur strax í takti 2, svo spennan er komin áður en þú hefur komið þér fyrir. IV fær tvo takta og þar hvílir söngurinn. Síðustu fjórir taktarnir skipta milli I og V.",
+  "taktar": {
+    "takt": [
+      "A7",
+      "E7",
+      "D7",
+      "D7",
+      "A7",
+      "E7",
+      "A7",
+      "E7"
+    ],
+    "rom": [
+      "I",
+      "V",
+      "IV",
+      "IV",
+      "I",
+      "V",
+      "I",
+      "V"
+    ],
+    "skyring": [
+      "Heima í einn takt.",
+      "V strax.",
+      "IV slakar á.",
+      "IV áfram.",
+      "Heim.",
+      "V, stutt spurning.",
+      "Svarið.",
+      "Viðsnúningur."
+    ]
+  },
+  "kennsla": [
+    "tolf-takta-blus",
+    "pentatonik"
+  ],
+  "blus": true,
+  "skali": [
+    "moll-penta",
+    "A",
+    5,
+    8
+  ],
+  "myndbond": [
+    "key-highway"
+  ],
+  "tenglar": [
+    [
+      "Nótur og tabs hjá Musicnotes",
+      "https://www.musicnotes.com/sheetmusic/eric-clapton/key-to-the-highway/MN0092496"
+    ]
+  ],
+  "rettur": "Lagið nýtur höfundaréttar. Hér eru því aðeins grip, hljómagangur og ásláttur."
+}

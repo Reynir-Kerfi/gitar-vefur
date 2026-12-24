@@ -1,0 +1,181 @@
+{
+  "id": "heims-um-bol",
+  "titill": "Heims um ból",
+  "flokkur": [
+    "islenskt"
+  ],
+  "hofundar": "Lag: Franz Xaver Gruber, 1818. Texti: Sveinbjörn Egilsson.",
+  "lykill": "G",
+  "takttegund": "6/8",
+  "hradi": 120,
+  "capo": "Capo á 2. bandi ef þú vilt syngja hærra",
+  "stig": 1,
+  "stutt": "Þrjú grip og vaggandi taktur. Fyrsta jólalagið þitt.",
+  "grip": [
+    "G",
+    "D7",
+    "C"
+  ],
+  "slag": "D--D-U",
+  "afhverju": "Lagið er í G-dúr og notar aðeins **I, IV og V**: G, C og D7. Fyrstu tveir taktarnir hvíla heima. D7 skapar spennu við „signuð mær“ og G leysir hana. C opnar miðkaflann og færir okkur að heiman. Hápunkturinn er í takti 9, þar sem laglínan nær hæst yfir D7, forhljómnum.",
+  "taktar": {
+    "takt": [
+      "G",
+      "G",
+      "D7",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "D7",
+      "G",
+      "G D7",
+      "G"
+    ],
+    "rom": [
+      "I",
+      "I",
+      "V",
+      "I",
+      "IV",
+      "I",
+      "IV",
+      "I",
+      "V",
+      "I",
+      "I V",
+      "I"
+    ],
+    "skyring": [
+      "Heima. Vaggan byrjar.",
+      "Áfram heima.",
+      "Forhljómurinn. Fyrsta spennan.",
+      "Leyst heim.",
+      "Undirforhljómurinn opnar miðkaflann.",
+      "Heim.",
+      "Sama ferð aftur.",
+      "Heim.",
+      "Hæsta nótan og mesta spennan.",
+      "Lausnin.",
+      "Hálfur taktur á G, hálfur á D7. Skiptu á fjórða slagi.",
+      "Komin heim."
+    ]
+  },
+  "tab": {
+    "tegund": "Laglína",
+    "hradi": 120,
+    "taktar": [
+      {
+        "c": "G",
+        "t": "2.3:1.5 1.0:0.5 2.3:1 2.0:3",
+        "l": "Heims um ból,"
+      },
+      {
+        "c": "G",
+        "t": "2.3:1.5 1.0:0.5 2.3:1 2.0:3",
+        "l": "helg eru jól,"
+      },
+      {
+        "c": "D7",
+        "t": "1.5:2 1.5:1 1.2:3",
+        "l": "signuð mær"
+      },
+      {
+        "c": "G",
+        "t": "1.3:2 1.3:1 2.3:3",
+        "l": "son Guðs ól,"
+      },
+      {
+        "c": "C",
+        "t": "1.0:2 1.0:1 1.3:1.5 1.2:0.5 1.0:1",
+        "l": "frelsun mannanna,"
+      },
+      {
+        "c": "G",
+        "t": "2.3:1.5 1.0:0.5 2.3:1 2.0:3",
+        "l": "frelsisins lind,"
+      },
+      {
+        "c": "C",
+        "t": "1.0:2 1.0:1 1.3:1.5 1.2:0.5 1.0:1",
+        "l": "frumglæði ljóssins, en"
+      },
+      {
+        "c": "G",
+        "t": "2.3:1.5 1.0:0.5 2.3:1 2.0:3",
+        "l": "gjörvöll mannkind"
+      },
+      {
+        "c": "D7",
+        "t": "1.5:2 1.5:1 1.8:1.5 1.5:0.5 1.2:1",
+        "l": "meinvill í myrkrunum"
+      },
+      {
+        "c": "G",
+        "t": "1.3:3 1.7:3",
+        "l": "lá,"
+      },
+      {
+        "c": "G D7",
+        "t": "1.3:1.5 2.3:0.5 2.0:1 2.3:1.5 2.1:0.5 3.2:1",
+        "l": "meinvill í myrkrunum"
+      },
+      {
+        "c": "G",
+        "t": "3.0:6",
+        "l": "lá."
+      }
+    ]
+  },
+  "texti": [
+    {
+      "k": "1. erindi",
+      "l": [
+        "[G]Heims um ból, helg eru jól,",
+        "[D7]signuð mær [G]son Guðs ól,",
+        "[C]frelsun mannanna, [G]frelsisins lind,",
+        "[C]frumglæði ljóssins, en [G]gjörvöll mannkind",
+        "[D7]meinvill í myrkrunum [G]lá,",
+        "[G]meinvill í [D7]myrkrunum [G]lá."
+      ]
+    },
+    {
+      "k": "2. erindi",
+      "l": [
+        "[G]Heimi í hátíð er ný,",
+        "[D7]himneskt ljós [G]lýsir ský,",
+        "[C]liggur í jötunni [G]lávarður heims,",
+        "[C]lifandi brunnur hins [G]andlega seims,",
+        "[D7]konungur lífs vors og [G]ljóss,",
+        "[G]konungur [D7]lífs vors og [G]ljóss."
+      ]
+    },
+    {
+      "k": "3. erindi",
+      "l": [
+        "[G]Heyra má himnum í frá",
+        "[D7]englasöng: [G]Hallelúja.",
+        "[C]Friður á jörðu, því [G]faðirinn er",
+        "[C]fús þeim að líkna, sem [G]tilreiðir sér",
+        "[D7]samastað syninum [G]hjá,",
+        "[G]samastað [D7]syninum [G]hjá."
+      ]
+    }
+  ],
+  "kennsla": [
+    "fyrstu-gripin",
+    "taktur-og-aslattur",
+    "durskalinn"
+  ],
+  "skali": [
+    "dur",
+    "G",
+    0,
+    8
+  ],
+  "myndbond": [
+    "heims-um-bol"
+  ],
+  "rettur": "Lag og texti eru úr höfundarétti."
+}

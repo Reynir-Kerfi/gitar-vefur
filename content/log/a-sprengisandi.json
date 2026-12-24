@@ -1,0 +1,98 @@
+{
+  "id": "a-sprengisandi",
+  "titill": "Á Sprengisandi",
+  "flokkur": [
+    "islenskt"
+  ],
+  "hofundar": "Lag: Sigvaldi Kaldalóns (1881–1946). Ljóð: Grímur Thomsen (1820–1896).",
+  "lykill": "Am",
+  "takttegund": "4/4",
+  "hradi": 110,
+  "capo": "Ekki nauðsynlegt",
+  "stig": 2,
+  "stutt": "Ríðum, ríðum! Am og E7 í kappreið yfir sandinn.",
+  "grip": [
+    "Am",
+    "E",
+    "E7",
+    "Dm",
+    "F7"
+  ],
+  "slag": "D-DUD-DU",
+  "afhverju": "Lagið er í A-moll. Fyrri hlutinn er bara **i og V**: Am og E. E breytist í E7 um miðja línu, sjöundin bætist við og togið heim í Am eykst. Í viðlaginu kemur **iv**, Dm, og léttir á. **F7** liggur aðeins hálftóni ofan við E7 og sígur niður í það. Þetta skref gefur endinum dramatíkina.",
+  "tab": {
+    "tegund": "Undirleikur",
+    "hradi": 110,
+    "plokk": "b:1 3:1 2:1 3:1 1:1 3:1 2:1 3:1",
+    "plokkgrip": [
+      "Am",
+      "E",
+      "E7",
+      "Dm",
+      "F7",
+      "E7"
+    ],
+    "aths": "Plokkmynstur, eitt á hvert grip. Lærðu hvert um sig og fylgdu svo gripunum yfir textanum."
+  },
+  "texti": [
+    {
+      "k": "1. erindi",
+      "l": [
+        "[Am]Ríðum, ríðum, rekum yfir sandinn,",
+        "[E]rennur sól á [E7]bak við Arnarfell.",
+        "[Am]Hér á reiki er margur óhreinn andinn,",
+        "[E]úr því fer að [E7]skyggja á jökulsvell."
+      ]
+    },
+    {
+      "k": "Viðlag (tvisvar)",
+      "l": [
+        "[Am]Drottinn [Dm]leiði drösulinn [Am]minn,",
+        "[E7]drjúgur verður [Am]síðasti [F7]áfang[E7]inn.",
+        "[Am]Drottinn [Dm]leiði drösulinn [Am]minn,",
+        "[E7]drjúgur verður [Am]síðasti [F7]á[E7]fang[Am]inn."
+      ]
+    },
+    {
+      "k": "2. erindi",
+      "l": [
+        "[Am]Þei þei, þei þei! Þaut í holti tófa,",
+        "[E]þurran vill hún [E7]blóði væta góm,",
+        "[Am]eða líka einhver var að hóa",
+        "[E]undarlega [E7]digrum karlaróm.",
+        "[Am]Útilegu[Dm]menn í Ódáða[Am]hraun",
+        "[E7]eru kannski að [Am]smala [F7]fé á [E7]laun.",
+        "[Am]Útilegu[Dm]menn í Ódáða[Am]hraun",
+        "[E7]eru kannski að [Am]smala [F7]fé [E7]á [Am]laun."
+      ]
+    },
+    {
+      "k": "3. erindi",
+      "l": [
+        "[Am]Ríðum, ríðum, rekum yfir sandinn,",
+        "[E]rökkrið er að [E7]síga á Herðubreið.",
+        "[Am]Álfadrottning er að beisla gandinn,",
+        "[E]ekki er gott að [E7]verða á hennar leið.",
+        "[Am]Vænsta [Dm]klárinn vildi ég gefa [Am]til",
+        "að [E7]vera kominn [Am]ofan í [F7]Kiða[E7]gil.",
+        "[Am]Vænsta [Dm]klárinn vildi ég gefa [Am]til",
+        "að [E7]vera kominn [Am]ofan í [F7]Kið[E7]a[Am]gil."
+      ]
+    }
+  ],
+  "kennsla": [
+    "moll",
+    "taktur-og-aslattur",
+    "fyrstu-gripin"
+  ],
+  "skali": [
+    "hljomhaefur-moll",
+    "A",
+    0,
+    4
+  ],
+  "myndbond": [
+    "a-sprengisandi"
+  ],
+  "rettur": "Lag og ljóð eru úr höfundarétti (meira en 70 ár frá andláti beggja höfunda)."
+}

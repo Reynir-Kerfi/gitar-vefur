@@ -1,0 +1,88 @@
+{
+  "id": "the-thrill-is-gone",
+  "titill": "The Thrill Is Gone",
+  "flokkur": [
+    "blus"
+  ],
+  "hofundar": "Roy Hawkins og Rick Darnell, 1951. Þekktast með B.B. King.",
+  "lykill": "Bm",
+  "takttegund": "4/4",
+  "hradi": 90,
+  "capo": "Capo á 2. bandi og grip í Am, ef þvergripin eru erfið",
+  "stig": 3,
+  "stutt": "Mollblús í Bm með dramatísku skrefi í takti 9.",
+  "grip": [
+    "Bm7",
+    "Em7",
+    "Gmaj7",
+    "F#7"
+  ],
+  "slag": "D-DU-UDU",
+  "afhverju": "Þetta er **mollblús**: i og iv eru mollgrip. Í takti 9 kemur ekki V heldur **bVI**, Gmaj7, bjart dúrgrip sem kemur á óvart. Það liggur hálftóni ofan við **V7**, F#7, og sígur þangað. F#7 inniheldur A#, hækkuðu sjöundina úr hljómhæfum moll, og togar fast heim í Bm.",
+  "taktar": {
+    "takt": [
+      "Bm7",
+      "Bm7",
+      "Bm7",
+      "Bm7",
+      "Em7",
+      "Em7",
+      "Bm7",
+      "Bm7",
+      "Gmaj7",
+      "F#7",
+      "Bm7",
+      "Bm7"
+    ],
+    "rom": [
+      "i",
+      "i",
+      "i",
+      "i",
+      "iv",
+      "iv",
+      "i",
+      "i",
+      "bVI",
+      "V",
+      "i",
+      "i"
+    ],
+    "skyring": [
+      "Heima í moll.",
+      "Heima.",
+      "Heima.",
+      "Heima.",
+      "iv, líka moll. Liturinn dýpkar.",
+      "Áfram á iv.",
+      "Heim.",
+      "Heima.",
+      "bVI: óvænt birta á hápunktinum.",
+      "V7 sígur niður úr bVI og togar heim.",
+      "Heima.",
+      "Heima."
+    ]
+  },
+  "kennsla": [
+    "moll",
+    "pentatonik",
+    "thvergrip"
+  ],
+  "blus": true,
+  "skali": [
+    "moll-penta",
+    "B",
+    7,
+    10
+  ],
+  "myndbond": [
+    "thrill"
+  ],
+  "tenglar": [
+    [
+      "Texti, nótur og tabs hjá Sheet Music Direct",
+      "https://www.sheetmusicdirect.com/en-US/se/ID_No/20114/Product.aspx"
+    ]
+  ],
+  "rettur": "Lagið nýtur höfundaréttar. Hér eru því aðeins grip, hljómagangur og ásláttur."
+}

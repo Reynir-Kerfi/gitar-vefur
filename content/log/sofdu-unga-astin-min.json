@@ -1,0 +1,84 @@
+{
+  "id": "sofdu-unga-astin-min",
+  "titill": "Sofðu unga ástin mín",
+  "flokkur": [
+    "islenskt"
+  ],
+  "hofundar": "Íslenskt þjóðlag. Ljóð: Jóhann Sigurjónsson (1880–1919).",
+  "lykill": "Am",
+  "takttegund": "4/4",
+  "hradi": 72,
+  "capo": "Ekki nauðsynlegt",
+  "stig": 2,
+  "stutt": "Vögguvísan sem allir þekkja, plokkuð rólega.",
+  "grip": [
+    "Am",
+    "E7",
+    "G7",
+    "C",
+    "F",
+    "E"
+  ],
+  "slag": "D---D-D-",
+  "afhverju": "Lagið er í A-moll og **E7** togar okkur heim aftur og aftur. Í miðju erindi gerist nokkuð fallegt: **G7** leiðir í **C**, dúrfrænda A-moll. Það birtir í eina hendingu áður en E7 dregur okkur aftur í myrkrið. F sígur svo um hálftón niður í E.",
+  "tab": {
+    "tegund": "Undirleikur",
+    "hradi": 72,
+    "plokk": "b:1 3:1 2:1 3:1 1:1 3:1 2:1 3:1",
+    "plokkgrip": [
+      "Am",
+      "E7",
+      "G7",
+      "C",
+      "F",
+      "E"
+    ],
+    "aths": "Plokkmynstur, eitt á hvert grip. Spilaðu mjúkt og láttu strengina hljóma saman."
+  },
+  "texti": [
+    {
+      "k": "1. erindi",
+      "l": [
+        "[Am]Sofðu, unga [E7]ástin [Am]mín,",
+        "úti regnið [E7]grætur.",
+        "[Am]Mamma geymir [G7]gullin [C]þín,",
+        "[E7]gamla leggi og [F]völu[E]skrín.",
+        "[Am]Við skulum ekki vaka um [E]dimmar [E7]næt[Am]ur."
+      ]
+    },
+    {
+      "k": "2. erindi",
+      "l": [
+        "[Am]Það er margt, sem [E7]myrkrið [Am]veit,",
+        "minn er hugur [E7]þungur.",
+        "[Am]Oft ég svarta [G7]sandinn [C]leit",
+        "[E7]svíða grænan [F]engi[E]reit.",
+        "[Am]Í jöklinum hljóða dauða[E]djúpar [E7]sprung[Am]ur."
+      ]
+    },
+    {
+      "k": "3. erindi",
+      "l": [
+        "[Am]Sofðu lengi, [E7]sofðu [Am]rótt,",
+        "seint mun best að [E7]vakna.",
+        "[Am]Mæðan kenna [G7]mun þér [C]fljótt,",
+        "[E7]meðan hallar [F]degi [E]skjótt,",
+        "[Am]að mennirnir elska, missa, [E]gráta og [E7]sakn[Am]a."
+      ]
+    }
+  ],
+  "kennsla": [
+    "moll",
+    "hvernig-grip-verda-til"
+  ],
+  "skali": [
+    "hljomhaefur-moll",
+    "A",
+    0,
+    4
+  ],
+  "myndbond": [
+    "sofdu"
+  ],
+  "rettur": "Þjóðlag og ljóð úr höfundarétti. Undirleikurinn er okkar eigin útsetning."
+}
