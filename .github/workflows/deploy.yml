@@ -12,6 +12,8 @@ concurrency:
   cancel-in-progress: true
 jobs:
   birta:
+    # Ókeypis GitHub Pages krefst þess að geymslan sé opin.
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
