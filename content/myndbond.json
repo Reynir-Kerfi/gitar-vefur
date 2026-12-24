@@ -1,1 +1,266 @@
-{}
+{
+  "stilling": {
+    "id": "X2EmpWr9vUc",
+    "titill": "How to Tune Your Guitar For Beginners",
+    "ras": "JustinGuitar",
+    "synir": "Hvernig þú stillir gítar frá grunni.",
+    "laera": "Að stilla strengina sex áður en þú spilar.",
+    "stig": "Byrjendur",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "fyrstu-grip": [
+    {
+      "id": "GpImc899kpE",
+      "titill": "Gítanámskeið fyrir byrjendur - Ókeypis",
+      "ras": "Jon Karason",
+      "synir": "Ókeypis gítarnámskeið á íslensku fyrir byrjendur.",
+      "laera": "Fyrstu skrefin á gítar, útskýrð á íslensku.",
+      "stig": "Byrjendur",
+      "mal": "íslenska",
+      "stadfest": true
+    },
+    {
+      "id": "vtsCbFHYCB4",
+      "titill": "Að byrja að læra á gítar - Tónholt",
+      "ras": "Tónholt",
+      "synir": "Kynning á því hvernig best er að byrja að læra á gítar.",
+      "laera": "Hvað skiptir máli þegar þú ert að byrja.",
+      "stig": "Byrjendur",
+      "mal": "íslenska",
+      "stadfest": true
+    }
+  ],
+  "aslattur": {
+    "id": "n45PDizCRLw",
+    "titill": "Your FIRST Strumming Pattern EVER!",
+    "ras": "JustinGuitar",
+    "synir": "Allra fyrsta ásláttinn, fyrir byrjendur.",
+    "laera": "Að halda jöfnum takti með hægri hendi.",
+    "stig": "Byrjendur",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "halsinn": {
+    "id": "6pvfjISBcPw",
+    "titill": "Guitar Theory For Beginners: How To Learn The Notes On The Fretboard",
+    "ras": "Anthony Serpiello Music",
+    "synir": "Aðferð til að læra nóturnar á hálsinum.",
+    "laera": "Að finna nótur á hálsinum án þess að leita.",
+    "stig": "Byrjendur",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "durskali": {
+    "id": "JExK8cVlHtU",
+    "titill": "How to play Major Scales - 1st fingering/ionian mode",
+    "ras": "yourguitartools",
+    "synir": "Fyrstu fingrasetninguna fyrir dúrskalann.",
+    "laera": "Að spila dúrskalann í færanlegu formi. Jónískur er annað nafn á dúrskalanum.",
+    "stig": "Miðstig",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "thrihljomar": {
+    "id": "aReLsWJ2Pmw",
+    "titill": "What Are Triads? (Chords)",
+    "ras": "Five Minute Mozart",
+    "synir": "Hvað þríhljómar eru. Þetta er almenn tónfræði, ekki bundin við gítar.",
+    "laera": "Hvernig þrjár nótur verða að gripi.",
+    "stig": "Miðstig",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "hljomagangar": {
+    "id": "EtCk-Iw6898",
+    "titill": "How Chords Work (The 7 Chords in a Key)",
+    "ras": "Ry Naylor Guitar",
+    "synir": "Gripin sjö sem búa í hverri tóntegund.",
+    "laera": "Af hverju sum grip eiga saman.",
+    "stig": "Miðstig",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "tolf-taktar": {
+    "id": "oEbgIiiHw5g",
+    "titill": "12 Bar Blues Progression",
+    "ras": "JustinGuitar",
+    "synir": "Hljómaganginn í 12 takta blús.",
+    "laera": "Að fylgja töktunum tólf og skipta á réttum stöðum.",
+    "stig": "Miðstig",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "pentatonik": {
+    "id": "G-X1RemAzks",
+    "titill": "Minor Pentatonic Scale",
+    "ras": "JustinGuitar",
+    "synir": "Moll-pentatóníska skalann fyrir byrjendur.",
+    "laera": "Fyrstu stöðu skalans og hvernig hún er æfð.",
+    "stig": "Miðstig",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "blus-solo": {
+    "id": "hvIA6r_WYkI",
+    "titill": "How a BEGINNER can Start Improvising Blues Guitar over a 12 Bar Blues",
+    "ras": "Learning Guitar Now",
+    "synir": "Hvernig byrjandi getur spunnið sóló yfir 12 takta blús.",
+    "laera": "Að búa til einfaldar setningar yfir hljómaganginn.",
+    "stig": "Miðstig",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "thvergrip": {
+    "id": "IxXG5S8vSd8",
+    "titill": "Fail-Proof Guide To Easy Barre Chords on Guitar",
+    "ras": "JustinGuitar",
+    "synir": "Leiðbeiningar um þvergrip, skref fyrir skref.",
+    "laera": "Að láta alla strengi hljóma í þvergripi.",
+    "stig": "Lengra komnir",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "moll": {
+    "id": "TNZYEi7Qvto",
+    "titill": "Harmonic Minor Vs. Natural Minor: Which To Use And When",
+    "ras": "Now YOU Shred Backing Tracks",
+    "synir": "Muninn á hljómhæfum og náttúrulegum moll.",
+    "laera": "Hvenær hvor skalinn á við.",
+    "stig": "Lengra komnir",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "kirkjutontegundir": {
+    "id": "oF9TYm0Ck9U",
+    "titill": "A Guide to the Seven Modes of the Major Scale",
+    "ras": "Acoustic Guitar Magazine",
+    "synir": "Kirkjutóntegundirnar sjö í dúrskalanum.",
+    "laera": "Hvernig sömu nótur fá ólíkan blæ.",
+    "stig": "Lengra komnir",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "heims-um-bol": [
+    {
+      "id": "eud5K1sTB3I",
+      "titill": "Heims um ból",
+      "ras": "Rúnar Júlíusson - Topic",
+      "synir": "Upptaka af laginu í heild. Þetta er flutningur en ekki kennsla.",
+      "laera": "Hlustaðu eftir vaggandi 6/8 taktinum og hvenær gripin skipta.",
+      "stig": "Byrjendur",
+      "mal": "íslenska",
+      "stadfest": true
+    },
+    {
+      "id": "xykP-spSKgA",
+      "titill": "Silent Night Guitar Lesson - Easy Strumming",
+      "ras": "Relax and Learn Guitar",
+      "synir": "Gítarkennslu í laginu með einföldum áslætti.",
+      "laera": "Að halda áslættinum jöfnum. Tóntegund og grip geta verið önnur en hér.",
+      "stig": "Byrjendur",
+      "mal": "enska",
+      "stadfest": true
+    }
+  ],
+  "a-sprengisandi": {
+    "id": "ELVmYw_pqMg",
+    "titill": "Á Sprengisandi",
+    "ras": "Gabriel Kent - Topic",
+    "synir": "Upptaka af laginu í heild. Þetta er flutningur en ekki kennsla.",
+    "laera": "Hlustaðu eftir reiðtaktinum og skiptunum í viðlaginu.",
+    "stig": "Miðstig",
+    "mal": "íslenska",
+    "stadfest": true
+  },
+  "krummavisur": {
+    "id": "mMDylEK41j8",
+    "titill": "Krummi svaf í klettagjá",
+    "ras": "Björgvin Halldórsson - Topic",
+    "synir": "Upptaka af laginu í heild. Þetta er flutningur en ekki kennsla.",
+    "laera": "Lærðu laglínuna eftir eyranu. Tóntegundin getur verið önnur en hér.",
+    "stig": "Byrjendur",
+    "mal": "íslenska",
+    "stadfest": true
+  },
+  "sofdu": {
+    "id": "1_wtaFPfUyY",
+    "titill": "Sofðu Unga Ástin Mín",
+    "ras": "Kaleo - Topic",
+    "synir": "Upptaka af laginu í heild. Þetta er flutningur en ekki kennsla.",
+    "laera": "Lærðu laglínuna og hlustaðu eftir rólega taktinum.",
+    "stig": "Miðstig",
+    "mal": "íslenska",
+    "stadfest": true
+  },
+  "stal-og-hnifur": {
+    "id": "bb_0OlGC9Fs",
+    "titill": "Stál og hnífur",
+    "ras": "Bubbi Morthens - Topic",
+    "synir": "Upptaka af laginu í heild. Þetta er flutningur en ekki kennsla.",
+    "laera": "Hlustaðu eftir gripaskiptunum og spilaðu með. Notaðu capo ef tónhæðin passar ekki.",
+    "stig": "Byrjendur",
+    "mal": "íslenska",
+    "stadfest": true
+  },
+  "romeo": {
+    "id": "NyP_22m7GOQ",
+    "titill": "Rómeó og Júlía",
+    "ras": "Bubbi Morthens - Topic",
+    "synir": "Upptaka af laginu í heild. Þetta er flutningur en ekki kennsla.",
+    "laera": "Hlustaðu eftir því hvernig lagið rís í viðlaginu.",
+    "stig": "Lengra komnir",
+    "mal": "íslenska",
+    "stadfest": true
+  },
+  "frankie": {
+    "id": "IenuBG5hAB0",
+    "titill": "Frankie and Johnny Folk Guitar Lesson",
+    "ras": "JamPlay",
+    "synir": "Gítarkennslu í laginu.",
+    "laera": "Hvernig undirleikurinn við lagið er spilaður. Útsetningin getur verið önnur en hér.",
+    "stig": "Byrjendur",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "sweet-home": {
+    "id": "7snLQVSZxH8",
+    "titill": "Sweet Home Chicago - Easy version - Guitar lesson",
+    "ras": "Joes Guitar lessons",
+    "synir": "Einfalda útgáfu af laginu fyrir gítar.",
+    "laera": "Að spila lagið með einföldum gripum.",
+    "stig": "Miðstig",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "key-highway": {
+    "id": "8mEvOMS1wJo",
+    "titill": "How To Play Key To The Highway Easy Arrangement",
+    "ras": "Blues Guitar Unleashed",
+    "synir": "Einfalda útsetningu á laginu.",
+    "laera": "Að heyra og spila átta takta formið.",
+    "stig": "Miðstig",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "thrill": {
+    "id": "7zSUyCD6A50",
+    "titill": "The Thrill Is Gone B.B. King chords and guitar lesson",
+    "ras": "electricsongs",
+    "synir": "Gripin í laginu og hvernig þau eru spiluð.",
+    "laera": "Hljómaganginn í mollblús.",
+    "stig": "Lengra komnir",
+    "mal": "enska",
+    "stadfest": true
+  },
+  "amazing-grace": {
+    "id": "evkxOpLGsAU",
+    "titill": "Amazing Grace | Easy Guitar Lesson (3 Chords)",
+    "ras": "Acoustic Selection",
+    "synir": "Kennslu í laginu með þremur gripum.",
+    "laera": "Að spila lagið í þrískiptum takti. Hér á síðunni bætum við Em við í lokin.",
+    "stig": "Byrjendur",
+    "mal": "enska",
+    "stadfest": true
+  }
+}

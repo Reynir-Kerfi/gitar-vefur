@@ -43,6 +43,10 @@ for (const f of fs.readdirSync('content/log')) {
     const D_ = { I: 0, i: 0, IV: 5, iv: 5, V: 7, vi: 9, bVI: 8, ii: 2 }; s.taktar.takt.forEach((c, i) => c.split(' ').forEach((x, j) => ok((T.pc(T.parseChord(x).root) - T.pc(s.lykill.replace('m', '')) + 12) % 12 === D_[s.taktar.rom[i].split(' ')[j]], `${f} taktur ${i + 1}`))); }
   if (s.tab?.taktar) { const last = s.tab.taktar.length - 1; s.tab.taktar.forEach((b, i) => { const l = D.parseTab(b.t).reduce((a, e) => a + e.dur, 0); ok(l === barLen(s.takttegund) || b.upp || i === last, `${f} tab ${i + 1}`); ok(midi(b.t).every(m => pcs('G', 'dur').includes(m % 12)), f); }); }
 }
+const vids = J('content/myndbond.json');
+for (const [k, l] of Object.entries(vids)) for (const v of [l].flat()) { ok(/^[\w-]{11}$/.test(v.id), 'slóð í ' + k); for (const f of ['titill', 'ras', 'synir', 'laera', 'stig', 'mal']) ok(v[f], `myndband ${k}: vantar ${f}`); }
+for (const f of fs.readdirSync('content/log')) for (const k of J('content/log/' + f).myndbond) ok(vids[k], `${f}: myndband ${k} vantar`);
+for (const f of [...lessons.map(x => 'kennsla/' + x), 'blus.md']) for (const m of fs.readFileSync('content/' + f, 'utf8').matchAll(/^@myndband (\S+)/gm)) ok(vids[m[1]], `${f}: myndband ${m[1]} vantar`);
 // Allir innri tenglar þurfa að vísa á síðu sem er til.
 execFileSync('node', ['build.js']);
 const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => (e.isDirectory() ? walk(d + '/' + e.name) : [d + '/' + e.name]));
